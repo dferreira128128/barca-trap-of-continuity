@@ -1,0 +1,5 @@
+pandas
+statsbombpy
+mplsoccer
+matplotlib
+numpy
